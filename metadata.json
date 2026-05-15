@@ -1,0 +1,8 @@
+{
+  "name": "Ets MINSI-IMMOBILIER",
+  "description": "Foncier, construction et matériaux BTP à Kribi et ses environs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
